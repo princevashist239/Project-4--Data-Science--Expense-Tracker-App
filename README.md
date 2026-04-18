@@ -1,0 +1,12 @@
+📌 Project OverviewThe Expense Tracker App is a data-driven financial tool designed to help users track, categorize, and visualize their spending habits. By converting raw transaction logs into actionable insights, this application enables better financial decision-making and budgeting behavior.This project demonstrates a complete industry-oriented workflow, moving from synthetic data generation to interactive dashboard deployment.🚀 Key FeaturesData Ingestion: Supports structured expense data including dates, categories, payment methods, and amounts.Automated Preprocessing: Standardizes categories and handles missing values for accurate reporting.Feature Engineering: Extracts time-based insights such as monthly trends and weekday spending patterns.Interactive Dashboard: A Streamlit-based UI with real-time filters for categories and transaction types.Financial Insights: Visualizes category-wise spending breakdowns and monthly income-vs-expense comparisons.🛠️ Tech StackProgramming Language: Python Data Manipulation: Pandas, NumPy Visualization: Matplotlib, Seaborn Web Framework: Streamlit (for the interactive dashboard) 📂 Project Structuredata/: Contains raw (expenses.csv) and cleaned (cleaned_expenses.csv) datasets.src/: Source code for data generation and preprocessing.app.py: The main interactive Streamlit dashboard.requirements.txt: List of all required Python libraries.🔧 Installation & Usage1. Setup EnvironmentBash# Create a virtual environment
+python -m venv venv
+# Activate it
+source venv/bin/activate # On Windows use `venv\Scripts\activate`
+2. Install DependenciesBashpip install -r requirements.txt
+3. Run the ProjectBash# Generate the data and clean it first
+python src/data_generator.py
+python src/preprocessing.py
+
+# Launch the dashboard
+streamlit run app.py
+📊 Business RelevanceThe personal finance software market is growing rapidly, with companies like Google Pay, CRED, and PhonePe using similar data-driven systems to help users analyze financial behavior. This app simulates those real-world products by identifying budget leaks and optimizing recurring expenses.🔮 Future RoadmapAI Predictions: Implementing models to predict future spending patterns based on historical data.Budgeting Alerts: Adding automated notifications when spending limits are reached.Real-time Integration: Connecting with bank APIs for live transaction tracking.Developed by: [Prince Vashist] Objective: Placement-ready project showcasing Data Science and Financial Analysis skills.
